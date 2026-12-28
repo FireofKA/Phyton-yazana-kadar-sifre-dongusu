@@ -1,6 +1,6 @@
 sifre=""
-while sifre!="python":
+while sifre!="Python":
     sifre=input("Şifreyi giriniz:")
-    if sifre!= "python":
+    if sifre!= "Python":
         print("Tekrar Deneyiniz")
 print("Giriş Başarılı")
